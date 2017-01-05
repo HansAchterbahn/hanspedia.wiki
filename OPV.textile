@@ -1,0 +1,4 @@
+h1. Vierfach OPVs
+
+|Name    |Ausführung|Datenblatt|Preis|Distributer|
+|LMC6484 |DIP & SOIC|TI        |     |Reichelt   |
