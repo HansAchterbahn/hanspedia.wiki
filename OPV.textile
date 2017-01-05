@@ -1,5 +1,7 @@
 h1. Vierfach OPVs
 
+!http://www.chinaicmart.com/uploadfile/ic-data/200932621506622.jpg(Top View 4x OPV)!
+
 |Name    |Ausführung|Preis |Datenblatt |Distributer |
 |LMC6484 |DIP  |2.60€ |"TI":http://www.ti.com/lit/ds/symlink/lmc6484.pdf|"Reichelt":http://www.reichelt.de/ICs-LMC-LS-/LMC-6484-AIN/3/index.html?ACTION=3&LA=446&ARTICLE=187834&GROUPID=5467&artnr=LMC+6484+AIN&SEARCH=LMC6484 |
 |        |SOIC | 2.55€| |"Reichelt":http://www.reichelt.de/ICs-LMC-LS-/LMC-6484-IM/3/index.html?ACTION=3&LA=446&ARTICLE=109418&GROUPID=5467&artnr=LMC+6484+IM&SEARCH=LMC6484|
